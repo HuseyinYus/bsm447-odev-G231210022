@@ -20,12 +20,12 @@ Düzen: Liste ve Kaydedilenler alt sekmelerdedir (Bottom Tab Navigator); Detay, 
 
 | Liste | Detay | Kaydedilenler |
 |---|---|---|
-| ![Liste](docs/liste.png) | ![Detay](docs/detay.png) | ![Kaydedilenler](docs/kaydedilenler.png) |
+| <img src="docs/liste.jpg" width="250"> | <img src="docs/detay.jpg" width="250"> | <img src="docs/kaydedilenler.jpg" width="250"> |
 
 ## Bağlantılar
 
 - **APK:** https://expo.dev/accounts/h_yusuf/projects/bsm447-odev-G231210022/builds/ed8391cd-8067-4710-a8c4-cbd2d7c1a098
-- **Ekran kaydı (en fazla 1 dk):** _(video bağlantısı buraya)_
+- **Ekran kaydı (en fazla 1 dk):** https://drive.google.com/file/d/11xq5x-zKxhfeqsqnlmc0SnIR7LEZ9xe5/view?usp=sharing
 
 ## Çalıştırma
 
