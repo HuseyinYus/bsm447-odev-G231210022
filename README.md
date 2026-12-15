@@ -24,7 +24,7 @@ Düzen: Liste ve Kaydedilenler alt sekmelerdedir (Bottom Tab Navigator); Detay, 
 
 ## Bağlantılar
 
-- **APK:** _(EAS build bağlantısı buraya)_
+- **APK:** https://expo.dev/accounts/h_yusuf/projects/bsm447-odev-G231210022/builds/ed8391cd-8067-4710-a8c4-cbd2d7c1a098
 - **Ekran kaydı (en fazla 1 dk):** _(video bağlantısı buraya)_
 
 ## Çalıştırma
