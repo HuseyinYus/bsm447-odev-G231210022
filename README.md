@@ -25,7 +25,7 @@ Düzen: Liste ve Kaydedilenler alt sekmelerdedir (Bottom Tab Navigator); Detay, 
 ## Bağlantılar
 
 - **APK:** https://expo.dev/accounts/h_yusuf/projects/bsm447-odev-G231210022/builds/ed8391cd-8067-4710-a8c4-cbd2d7c1a098
-- **Ekran kaydı (en fazla 1 dk):** https://drive.google.com/file/d/11xq5x-zKxhfeqsqnlmc0SnIR7LEZ9xe5/view?usp=sharing
+- **Ekran kaydı (en fazla 1 dk):** https://drive.google.com/file/d/1lRMDgAS4QEGQfSkOgKnnkOGJKx1mgclv/view?usp=sharing
 
 ## Çalıştırma
 
